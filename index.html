@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>장혁수 | Portfolio</title>
+  <meta name="description" content="Python 백엔드 개발자 장혁수의 포트폴리오">
+  <meta property="og:title" content="장혁수 | Portfolio">
+  <meta property="og:description" content="공공 데이터를 쓸모 있는 서비스로 만드는 Python 백엔드 개발자">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- 저장된 테마를 먼저 적용해서 깜빡임 방지 -->
+  <script>
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="logo" id="logo"></a>
+      <nav class="nav-links" aria-label="섹션 이동">
+        <a href="#about">소개</a>
+        <a href="#skills">기술</a>
+        <a href="#projects">프로젝트</a>
+        <a href="#timeline">이력</a>
+        <a href="#contact">연락</a>
+      </nav>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="다크 모드 전환">
+        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="eyebrow" id="heroRole"></p>
+      <h1 id="heroName"></h1>
+      <p class="tagline" id="heroTagline"></p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">프로젝트 보기</a>
+        <a class="btn" id="heroGithub" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <section id="about" class="section wrap">
+      <h2 class="section-title"><span>01</span>소개</h2>
+      <div class="about" id="aboutBody"></div>
+    </section>
+
+    <section id="skills" class="section wrap">
+      <h2 class="section-title"><span>02</span>기술 스택</h2>
+      <div class="skills" id="skillsBody"></div>
+    </section>
+
+    <section id="projects" class="section wrap">
+      <h2 class="section-title"><span>03</span>프로젝트</h2>
+      <div id="featuredBody"></div>
+      <div class="grid" id="projectsBody"></div>
+    </section>
+
+    <section id="timeline" class="section wrap">
+      <h2 class="section-title"><span>04</span>경력 · 학력</h2>
+      <ol class="timeline" id="timelineBody"></ol>
+    </section>
+
+    <section id="contact" class="section wrap contact">
+      <h2 class="section-title"><span>05</span>연락하기</h2>
+      <p>함께 일할 기회나 궁금한 점이 있다면 편하게 연락 주세요.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" id="contactEmail"></a>
+        <a class="btn" id="contactGithub" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p id="footerText"></p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
